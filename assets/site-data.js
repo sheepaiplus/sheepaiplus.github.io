@@ -17,6 +17,29 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2026-12-03",
+      "title": "模型广场更新：新增 glm-5.4",
+      "excerpt": "本期收录 288 个模型，新增 1 个、下架 8 个，12 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-03",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "glm-5.4"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "glm-5.4"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-03/changes.json"
+    },
+    {
       "date": "2026-12-02",
       "title": "模型广场更新：下架 7 个旧模型",
       "excerpt": "本期收录 295 个模型，新增 0 个、下架 7 个，24 个模型的配置字段发生变化。",
