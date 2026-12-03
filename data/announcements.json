@@ -2,6 +2,43 @@
   "schema_version": 1,
   "items": [
     {
+      "date": "2026-12-04",
+      "title": "模型广场更新：新增 gpt-3.5-turbo 等 8 个模型",
+      "excerpt": "本期收录 289 个模型，新增 8 个、下架 7 个，18 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-04",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "gpt-3.5-turbo",
+        "gpt-3.5-turbo-0125",
+        "gpt-4-turbo",
+        "gpt-4-turbo-2024-04-09",
+        "gpt-5-codex",
+        "gpt-chat-latest",
+        "grok-1.5-video",
+        "grok-imagine-image"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "gpt-3.5-turbo",
+        "gpt-3.5-turbo-0125",
+        "gpt-4-turbo",
+        "gpt-4-turbo-2024-04-09",
+        "gpt-5-codex",
+        "gpt-chat-latest",
+        "grok-1.5-video",
+        "grok-imagine-image"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-04/changes.json"
+    },
+    {
       "date": "2026-12-03",
       "title": "模型广场更新：新增 glm-5.4",
       "excerpt": "本期收录 288 个模型，新增 1 个、下架 8 个，12 个模型的配置字段发生变化。",
