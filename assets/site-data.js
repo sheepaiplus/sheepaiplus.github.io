@@ -17,6 +17,35 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2026-12-05",
+      "title": "模型广场更新：新增 MiniMax-M4 等 4 个模型",
+      "excerpt": "本期收录 290 个模型，新增 4 个、下架 3 个，12 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-05",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "MiniMax-M4",
+        "gemini-4-argon",
+        "jev-1.13.0",
+        "jev-1.14.0"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "MiniMax-M4",
+        "gemini-4-argon",
+        "jev-1.13.0",
+        "jev-1.14.0"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-05/changes.json"
+    },
+    {
       "date": "2026-12-04",
       "title": "模型广场更新：新增 gpt-3.5-turbo 等 8 个模型",
       "excerpt": "本期收录 289 个模型，新增 8 个、下架 7 个，18 个模型的配置字段发生变化。",
