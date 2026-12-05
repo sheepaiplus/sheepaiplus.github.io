@@ -1,0 +1,74 @@
+{
+  "baseline": false,
+  "models_added": [],
+  "models_removed": [],
+  "models_changed": [
+    {
+      "model": "MiniMax-M4",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Self-Deployed-3"
+          ],
+          "after": [
+            "Self-Deployed-1",
+            "Self-Deployed-2",
+            "Self-Deployed-3"
+          ]
+        }
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "AWS-Claude-2",
+            "AWS-Claude-3",
+            "Anthropic-Claude-1",
+            "Azure-Claude-1",
+            "Claude-Code-2"
+          ],
+          "after": [
+            "AWS-Claude-2",
+            "AWS-Claude-3",
+            "Anthropic-Claude-1",
+            "Azure-Claude-1",
+            "Claude-Code-1",
+            "Claude-Code-2",
+            "Kiro-Claude-1"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gpt-image-2.6-flare-c",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Gpt-Image-2"
+          ],
+          "after": [
+            "Gpt-Image-1",
+            "Gpt-Image-2"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gpt-image-2.6-sunburst-c",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Gpt-Image-2"
+          ],
+          "after": [
+            "Gpt-Image-1",
+            "Gpt-Image-2"
+          ]
+        }
+      }
+    }
+  ],
+  "group_ratio_changed": []
+}
