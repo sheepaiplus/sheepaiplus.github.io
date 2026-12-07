@@ -17,6 +17,26 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2026-12-08",
+      "title": "模型广场更新：下架 1 个旧模型",
+      "excerpt": "本期收录 290 个模型，新增 0 个、下架 1 个，13 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-08",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [],
+      "generated_from": "data/model-snapshots/2026-12-08/changes.json"
+    },
+    {
       "date": "2026-12-07",
       "title": "模型广场更新：新增 gemini-3.8-flash",
       "excerpt": "本期收录 291 个模型，新增 1 个、下架 0 个，0 个模型的配置字段发生变化。",
