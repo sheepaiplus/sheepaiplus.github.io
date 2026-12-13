@@ -2,6 +2,43 @@
   "schema_version": 1,
   "items": [
     {
+      "date": "2026-12-14",
+      "title": "模型广场更新：新增 gpt-3.5-turbo 等 8 个模型",
+      "excerpt": "本期收录 287 个模型，新增 8 个、下架 4 个，23 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-14",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "gpt-3.5-turbo",
+        "gpt-3.5-turbo-0125",
+        "gpt-4-turbo-2024-04-09",
+        "gpt-5-codex",
+        "gpt-6.3-astra",
+        "gpt-chat-latest",
+        "magi-2",
+        "o4-mini-2025-04-16"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "gpt-3.5-turbo",
+        "gpt-3.5-turbo-0125",
+        "gpt-4-turbo-2024-04-09",
+        "gpt-5-codex",
+        "gpt-6.3-astra",
+        "gpt-chat-latest",
+        "magi-2",
+        "o4-mini-2025-04-16"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-14/changes.json"
+    },
+    {
       "date": "2026-12-10",
       "title": "模型广场更新：新增 gemini-nano-banana-3 等 4 个模型",
       "excerpt": "本期收录 283 个模型，新增 4 个、下架 6 个，29 个模型的配置字段发生变化。",

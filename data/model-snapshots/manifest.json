@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-10",
+  "latest": "2026-12-14",
   "versions": [
     {
       "version": "2026-08-24",
@@ -531,6 +531,13 @@
       "version": "2026-12-10",
       "previous_version": "2026-12-09",
       "models": 283,
+      "groups": 62,
+      "raw_available": true
+    },
+    {
+      "version": "2026-12-14",
+      "previous_version": "2026-12-10",
+      "models": 287,
       "groups": 62,
       "raw_available": true
     }
