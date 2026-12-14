@@ -2,6 +2,31 @@
   "schema_version": 1,
   "items": [
     {
+      "date": "2026-12-15",
+      "title": "模型广场更新：新增 kling-image-v4、kling-image-v4-long",
+      "excerpt": "本期收录 283 个模型，新增 2 个、下架 6 个，3 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-15",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "kling-image-v4",
+        "kling-image-v4-long"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "kling-image-v4",
+        "kling-image-v4-long"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-15/changes.json"
+    },
+    {
       "date": "2026-12-14",
       "title": "模型广场更新：新增 gpt-3.5-turbo 等 8 个模型",
       "excerpt": "本期收录 287 个模型，新增 8 个、下架 4 个，23 个模型的配置字段发生变化。",
