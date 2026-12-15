@@ -17,6 +17,31 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2026-12-16",
+      "title": "模型广场更新：新增 gpt-4.1-nano、gpt-5.2-codex",
+      "excerpt": "本期收录 279 个模型，新增 2 个、下架 6 个，2 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-16",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "gpt-4.1-nano",
+        "gpt-5.2-codex"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "gpt-4.1-nano",
+        "gpt-5.2-codex"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-16/changes.json"
+    },
+    {
       "date": "2026-12-15",
       "title": "模型广场更新：新增 kling-image-v4、kling-image-v4-long",
       "excerpt": "本期收录 283 个模型，新增 2 个、下架 6 个，3 个模型的配置字段发生变化。",

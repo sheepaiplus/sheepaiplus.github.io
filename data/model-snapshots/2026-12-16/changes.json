@@ -1,0 +1,51 @@
+{
+  "baseline": false,
+  "models_added": [
+    "gpt-4.1-nano",
+    "gpt-5.2-codex"
+  ],
+  "models_removed": [
+    "gpt-3.5-turbo-0125",
+    "gpt-4-turbo-2024-04-09",
+    "gpt-5-codex",
+    "kling-image-v4",
+    "kling-image-v4-long",
+    "o4-mini-2025-04-16"
+  ],
+  "models_changed": [
+    {
+      "model": "gemini-4-hydrogen",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4",
+            "Vertex-Gemini-3"
+          ],
+          "after": [
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gpt-5.3-codex",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Openai-Gpt-1",
+            "Openai-Gpt-2"
+          ],
+          "after": [
+            "Azure-Gpt-4",
+            "Azure-Gpt-5",
+            "Openai-Gpt-1",
+            "Openai-Gpt-2"
+          ]
+        }
+      }
+    }
+  ],
+  "group_ratio_changed": []
+}
