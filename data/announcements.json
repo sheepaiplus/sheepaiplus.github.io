@@ -2,6 +2,29 @@
   "schema_version": 1,
   "items": [
     {
+      "date": "2026-12-17",
+      "title": "模型广场更新：新增 deepseek-v4.1-flash-1214",
+      "excerpt": "本期收录 279 个模型，新增 1 个、下架 1 个，33 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-17",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "deepseek-v4.1-flash-1214"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "deepseek-v4.1-flash-1214"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-17/changes.json"
+    },
+    {
       "date": "2026-12-16",
       "title": "模型广场更新：新增 gpt-4.1-nano、gpt-5.2-codex",
       "excerpt": "本期收录 279 个模型，新增 2 个、下架 6 个，2 个模型的配置字段发生变化。",
