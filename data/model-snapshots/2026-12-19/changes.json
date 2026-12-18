@@ -1,0 +1,351 @@
+{
+  "baseline": false,
+  "models_added": [],
+  "models_removed": [
+    "gpt-5.5-pro",
+    "mj_describe",
+    "mj_fast_variation"
+  ],
+  "models_changed": [
+    {
+      "model": "MiniMax-M4",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Self-Deployed-1",
+            "Self-Deployed-2",
+            "Self-Deployed-3"
+          ],
+          "after": [
+            "Hailuo-1",
+            "Self-Deployed-1",
+            "Self-Deployed-2"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Aistudio-Gemini-2",
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4",
+            "Vertex-Gemini-1",
+            "Vertex-Gemini-2",
+            "Vertex-Gemini-3"
+          ],
+          "after": [
+            "Aistudio-Gemini-2",
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4",
+            "Vertex-Gemini-2",
+            "Vertex-Gemini-3"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4",
+            "Vertex-Gemini-1",
+            "Vertex-Gemini-2",
+            "Vertex-Gemini-3"
+          ],
+          "after": [
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4",
+            "Vertex-Gemini-2",
+            "Vertex-Gemini-3"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Aistudio-Gemini-2",
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4",
+            "Vertex-Gemini-1",
+            "Vertex-Gemini-2",
+            "Vertex-Gemini-3"
+          ],
+          "after": [
+            "Aistudio-Gemini-2",
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4",
+            "Vertex-Gemini-2",
+            "Vertex-Gemini-3"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gemini-3.8-flash-tts",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Aistudio-Gemini-2",
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4",
+            "Vertex-Gemini-1",
+            "Vertex-Gemini-2",
+            "Vertex-Gemini-3"
+          ],
+          "after": [
+            "Aistudio-Gemini-2",
+            "Aistudio-Gemini-3",
+            "Aistudio-Gemini-4",
+            "Vertex-Gemini-2",
+            "Vertex-Gemini-3"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gpt-image-2-c",
+      "fields": {
+        "supported_endpoint_types": {
+          "before": [
+            "gemini",
+            "openai",
+            "openai-绘图",
+            "openai-编辑"
+          ],
+          "after": [
+            "openai-绘图",
+            "openai-编辑"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gpt-image-2.5-flare-c",
+      "fields": {
+        "supported_endpoint_types": {
+          "before": [
+            "OpenAI image edit",
+            "gemini",
+            "image-generation",
+            "openai"
+          ],
+          "after": [
+            "OpenAI image edit",
+            "image-generation"
+          ]
+        }
+      }
+    },
+    {
+      "model": "gpt-image-2.5-sunburst-c",
+      "fields": {
+        "supported_endpoint_types": {
+          "before": [
+            "OpenAI image edit",
+            "gemini",
+            "image-generation",
+            "openai"
+          ],
+          "after": [
+            "OpenAI image edit",
+            "image-generation"
+          ]
+        }
+      }
+    },
+    {
+      "model": "mj_blend",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_custom_zoom",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_high_variation",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_imagine",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_inpaint",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_low_variation",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_modal",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_pan",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_reroll",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_upload",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_upscale",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_variation",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "mj_zoom",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "MJ-2"
+          ],
+          "after": []
+        }
+      }
+    },
+    {
+      "model": "o3",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Azure-Gpt-2",
+            "Azure-Gpt-3",
+            "Azure-Gpt-4",
+            "Azure-Gpt-5",
+            "Openai-Gpt-1",
+            "Openai-Gpt-2"
+          ],
+          "after": [
+            "Azure-Gpt-2",
+            "Azure-Gpt-3",
+            "Azure-Gpt-4",
+            "Azure-Gpt-5"
+          ]
+        }
+      }
+    },
+    {
+      "model": "o3-mini",
+      "fields": {
+        "enable_groups": {
+          "before": [
+            "Azure-Gpt-2",
+            "Azure-Gpt-3",
+            "Azure-Gpt-4",
+            "Azure-Gpt-5",
+            "Openai-Gpt-1",
+            "Openai-Gpt-2"
+          ],
+          "after": [
+            "Azure-Gpt-2",
+            "Azure-Gpt-3",
+            "Azure-Gpt-4",
+            "Azure-Gpt-5"
+          ]
+        }
+      }
+    }
+  ],
+  "group_ratio_changed": []
+}

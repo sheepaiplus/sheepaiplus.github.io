@@ -17,6 +17,26 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2026-12-19",
+      "title": "模型广场更新：下架 3 个旧模型",
+      "excerpt": "本期收录 276 个模型，新增 0 个、下架 3 个，23 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-19",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [],
+      "generated_from": "data/model-snapshots/2026-12-19/changes.json"
+    },
+    {
       "date": "2026-12-18",
       "title": "模型广场更新：新增 jev-1.16.0、kling-image-v4",
       "excerpt": "本期收录 279 个模型，新增 2 个、下架 2 个，22 个模型的配置字段发生变化。",
