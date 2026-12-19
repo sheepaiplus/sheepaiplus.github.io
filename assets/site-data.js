@@ -17,6 +17,29 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2026-12-20",
+      "title": "模型广场更新：新增 gemini-helium",
+      "excerpt": "本期收录 268 个模型，新增 1 个、下架 9 个，10 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-20",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "gemini-helium"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "gemini-helium"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-20/changes.json"
+    },
+    {
       "date": "2026-12-19",
       "title": "模型广场更新：下架 3 个旧模型",
       "excerpt": "本期收录 276 个模型，新增 0 个、下架 3 个，23 个模型的配置字段发生变化。",
