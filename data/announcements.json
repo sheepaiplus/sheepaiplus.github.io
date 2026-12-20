@@ -2,6 +2,39 @@
   "schema_version": 1,
   "items": [
     {
+      "date": "2026-12-21",
+      "title": "模型广场更新：新增 qwen3.5-122b-a10b 等 6 个模型",
+      "excerpt": "本期收录 274 个模型，新增 6 个、下架 0 个，8 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-21",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "qwen3.5-122b-a10b",
+        "qwen3.5-27b",
+        "qwen3.5-35b-a3b",
+        "qwen3.5-397b-a17b",
+        "qwen3.5-plus",
+        "qwen3.5-plus-2026-02-15"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "qwen3.5-122b-a10b",
+        "qwen3.5-27b",
+        "qwen3.5-35b-a3b",
+        "qwen3.5-397b-a17b",
+        "qwen3.5-plus",
+        "qwen3.5-plus-2026-02-15"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-21/changes.json"
+    },
+    {
       "date": "2026-12-20",
       "title": "模型广场更新：新增 gemini-helium",
       "excerpt": "本期收录 268 个模型，新增 1 个、下架 9 个，10 个模型的配置字段发生变化。",
