@@ -17,6 +17,35 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2026-12-23",
+      "title": "模型广场更新：新增 claude-opus-5-6 等 4 个模型",
+      "excerpt": "本期收录 278 个模型，新增 4 个、下架 0 个，6 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-23",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "claude-opus-5-6",
+        "claude-sonnet-5-6",
+        "doubao-seedance-2-6-261215",
+        "muse-video-2.0"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "claude-opus-5-6",
+        "claude-sonnet-5-6",
+        "doubao-seedance-2-6-261215",
+        "muse-video-2.0"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-23/changes.json"
+    },
+    {
       "date": "2026-12-22",
       "title": "模型广场数据更新：2026-12-22",
       "excerpt": "本期收录 274 个模型，新增 0 个、下架 0 个，14 个模型的配置字段发生变化。",

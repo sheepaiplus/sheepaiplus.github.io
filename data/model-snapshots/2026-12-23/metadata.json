@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "version": "2026-12-23",
+  "created_at": "2026-12-22T23:01:17.291405+00:00",
+  "source_name": "pricing-2026-12-23.json",
+  "source_url": "https://sheepaiplus.top/api/pricing",
+  "raw_available": true,
+  "raw_sha256": "6c1865598463bb2fce1cc392627bcd257e7968e8006a61b3196eccb0d735a23f",
+  "previous_version": "2026-12-22",
+  "stats": {
+    "models": 278,
+    "groups": 62,
+    "vendors": 24,
+    "endpoints": 189,
+    "billing_types": {
+      "audio": 3,
+      "step": 34,
+      "cache": 19,
+      "basic": 216,
+      "image": 6
+    }
+  },
+  "anchor_checks": [
+    {
+      "name": "claude-opus-5",
+      "base_input": 5.0,
+      "aws_bedrock_1_input": 4.323564
+    },
+    {
+      "name": "gpt-5.6-sol",
+      "stage_1_input": 5.0,
+      "stage_2_input": 10.0
+    }
+  ]
+}
