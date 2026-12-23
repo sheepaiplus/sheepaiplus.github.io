@@ -17,6 +17,29 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2026-12-24",
+      "title": "模型广场更新：新增 pixverse-video-v7",
+      "excerpt": "本期收录 278 个模型，新增 1 个、下架 1 个，19 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-24",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "pixverse-video-v7"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "pixverse-video-v7"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-24/changes.json"
+    },
+    {
       "date": "2026-12-23",
       "title": "模型广场更新：新增 claude-opus-5-6 等 4 个模型",
       "excerpt": "本期收录 278 个模型，新增 4 个、下架 0 个，6 个模型的配置字段发生变化。",
