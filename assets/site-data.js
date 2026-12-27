@@ -17,6 +17,43 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2026-12-28",
+      "title": "模型广场更新：新增 doubao-seedance-2-6-flash-261215 等 8 个模型",
+      "excerpt": "本期收录 283 个模型，新增 8 个、下架 3 个，23 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-28",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "doubao-seedance-2-6-flash-261215",
+        "gpt-4.1-2025-04-14",
+        "gpt-4.1-nano-2025-04-14",
+        "hy4.1-flash",
+        "kimi-k3.2-flash",
+        "kling-image",
+        "kling-video-v4.5-preview",
+        "omni-1.2-flash"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "doubao-seedance-2-6-flash-261215",
+        "gpt-4.1-2025-04-14",
+        "gpt-4.1-nano-2025-04-14",
+        "hy4.1-flash",
+        "kimi-k3.2-flash",
+        "kling-image",
+        "kling-video-v4.5-preview",
+        "omni-1.2-flash"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-28/changes.json"
+    },
+    {
       "date": "2026-12-24",
       "title": "模型广场更新：新增 pixverse-video-v7",
       "excerpt": "本期收录 278 个模型，新增 1 个、下架 1 个，19 个模型的配置字段发生变化。",
