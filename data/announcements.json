@@ -2,6 +2,35 @@
   "schema_version": 1,
   "items": [
     {
+      "date": "2026-12-29",
+      "title": "模型广场更新：新增 doubao-seed-audio-1-5-261128 等 4 个模型",
+      "excerpt": "本期收录 280 个模型，新增 4 个、下架 7 个，25 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-29",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "doubao-seed-audio-1-5-261128",
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "seed-audio-1.0"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "doubao-seed-audio-1-5-261128",
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "seed-audio-1.0"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-29/changes.json"
+    },
+    {
       "date": "2026-12-28",
       "title": "模型广场更新：新增 doubao-seedance-2-6-flash-261215 等 8 个模型",
       "excerpt": "本期收录 283 个模型，新增 8 个、下架 3 个，23 个模型的配置字段发生变化。",
