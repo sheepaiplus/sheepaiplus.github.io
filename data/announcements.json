@@ -2,6 +2,29 @@
   "schema_version": 1,
   "items": [
     {
+      "date": "2026-12-30",
+      "title": "模型广场更新：新增 qwen-audio-3.1-asr-flash",
+      "excerpt": "本期收录 280 个模型，新增 1 个、下架 1 个，9 个模型的配置字段发生变化。",
+      "slug": "models-update-2026-12-30",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "qwen-audio-3.1-asr-flash"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "qwen-audio-3.1-asr-flash"
+      ],
+      "generated_from": "data/model-snapshots/2026-12-30/changes.json"
+    },
+    {
       "date": "2026-12-29",
       "title": "模型广场更新：新增 doubao-seed-audio-1-5-261128 等 4 个模型",
       "excerpt": "本期收录 280 个模型，新增 4 个、下架 7 个，25 个模型的配置字段发生变化。",
