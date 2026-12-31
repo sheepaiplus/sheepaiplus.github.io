@@ -17,6 +17,33 @@ window.SHEEPAIPLUS_DATA = {
   },
   "announcements": [
     {
+      "date": "2027-01-01",
+      "title": "模型广场更新：新增 gpt-5.3-codex 等 3 个模型",
+      "excerpt": "本期收录 282 个模型，新增 3 个、下架 0 个，12 个模型的配置字段发生变化。",
+      "slug": "models-update-2027-01-01",
+      "type": "update",
+      "category": "模型更新",
+      "keywords": [
+        "模型广场",
+        "模型更新",
+        "上架",
+        "下架",
+        "价格",
+        "分组",
+        "gpt-5.3-codex",
+        "gpt-5.5-pro",
+        "kling-3.0-turbo"
+      ],
+      "featured": true,
+      "related_guides": [],
+      "related_models": [
+        "gpt-5.3-codex",
+        "gpt-5.5-pro",
+        "kling-3.0-turbo"
+      ],
+      "generated_from": "data/model-snapshots/2027-01-01/changes.json"
+    },
+    {
       "date": "2026-12-31",
       "title": "模型广场更新：下架 1 个旧模型",
       "excerpt": "本期收录 279 个模型，新增 0 个、下架 1 个，10 个模型的配置字段发生变化。",
